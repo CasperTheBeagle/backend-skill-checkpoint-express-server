@@ -44,7 +44,9 @@ backend-skill-checkpoint-express-server/
 │   ├── API_DOCUMENTATION.md
 │   ├── DATABASE_SCHEMA.md
 │   ├── TESTING_STRATEGY.md
-│   └── ARCHITECTURE_DECISIONS.md
+│   ├── ARCHITECTURE_DECISIONS.md
+│   ├── CHECKPOINT_ASSIGNMENT.md
+│   └── COLLABORATIVE_TESTING.md
 └── README.md                 # This file
 ```
 
@@ -192,6 +194,8 @@ curl -X POST http://localhost:4000/api/questions/1/vote \
 - ✅ Input validation
 - ✅ Database operations
 - ✅ Integration workflows
+- ✅ Postman testing completed
+- ✅ All endpoints verified working
 
 ## 📖 Documentation
 
@@ -206,6 +210,10 @@ curl -X POST http://localhost:4000/api/questions/1/vote \
 - [`DATABASE_SCHEMA.md`](./DATABASE_SCHEMA.md) - โครงสร้างฐานข้อมูล
 - [`ARCHITECTURE_DECISIONS.md`](./ARCHITECTURE_DECISIONS.md) - บันทึกการตัดสินใจทางเทคนิค
 - [`TESTING_STRATEGY.md`](./TESTING_STRATEGY.md) - แผนการทดสอบ
+
+### Assignment Documentation
+- [`CHECKPOINT_ASSIGNMENT.md`](./CHECKPOINT_ASSIGNMENT.md) - เอกสารการส่งงาน
+- [`COLLABORATIVE_TESTING.md`](./COLLABORATIVE_TESTING.md) - บันทึกการทดสอบร่วมกัน
 
 ## 🎯 Features Implemented
 
@@ -229,9 +237,11 @@ curl -X POST http://localhost:4000/api/questions/1/vote \
 ### Code Statistics
 - **API Endpoints:** 11 endpoints
 - **Database Tables:** 5 tables
-- **Documentation Files:** 9 files
+- **Documentation Files:** 11 files
 - **Test Cases:** 35+ test cases
 - **Error Scenarios:** Complete coverage
+- **Commits:** 11 commits with detailed history
+- **Testing Status:** ✅ All endpoints verified
 
 ### Performance
 - **Response Time:** < 500ms target
@@ -347,7 +357,9 @@ This project is created for educational purposes as part of the Backend Skill Ch
 
 ---
 
-**Project Status:** ✅ Complete  
-**Last Updated:** 2026-02-04  
+**Project Status:** ✅ Complete & Tested  
+**Last Updated:** 2026-02-05  
 **Version:** 1.0.0  
-**Author:** Backend Skill Checkpoint Project
+**Author:** Backend Skill Checkpoint Project  
+**Testing:** ✅ All 11 endpoints verified with Postman  
+**Documentation:** ✅ 11 comprehensive documentation files
